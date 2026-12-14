@@ -1,0 +1,24 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Computers and versions
+      placeholder: "Main: macOS 15, Apple silicon. Other: Windows 11. EdgeHop 1.2.0"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Log lines
+      description: From .edgehop.log in your home folder. Remove names and addresses first.

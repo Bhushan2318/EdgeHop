@@ -26,7 +26,7 @@ with tempfile.TemporaryDirectory() as tmp:
         shutil.copy(root / f"{name}.py", app)
     for name in ("icon.ico", "icon.png"):
         shutil.copy(root / "packaging" / name, app / "packaging")
-    shutil.copy(root / "README.md", app / "README.txt")
+    shutil.copy(root / "docs" / "user-guide.md", app / "README.txt")
     for name in ("install.ps1", "uninstall.ps1"):
         text = (root / "packaging" / "windows" / name).read_text()
         (top / name).write_bytes(text.replace("\n", "\r\n").encode("ascii"))

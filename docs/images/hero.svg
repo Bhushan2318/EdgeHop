@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>The pointer hops from a Mac's screen to a Windows PC's screen over the local network</title>
+  <rect width="1200" height="520" rx="24" fill="#16202a"/>
+  <!-- laptop -->
+  <rect x="120" y="150" width="390" height="250" rx="16" fill="#0d1319" stroke="#5e6b75" stroke-width="4"/>
+  <rect x="138" y="168" width="354" height="214" rx="6" fill="#2e7d6b"/>
+  <path d="M84 402 H546 L530 424 H100 Z" fill="#5e6b75"/>
+  <text x="315" y="286" text-anchor="middle" font-size="34" font-weight="700" fill="#ffffff">Mac</text>
+  <text x="315" y="320" text-anchor="middle" font-size="19" fill="#d6ece7">keyboard and mouse plugged in</text>
+  <!-- monitor -->
+  <rect x="660" y="110" width="440" height="284" rx="16" fill="#0d1319" stroke="#5e6b75" stroke-width="4"/>
+  <rect x="678" y="128" width="404" height="248" rx="6" fill="#45617a"/>
+  <rect x="852" y="396" width="56" height="34" fill="#5e6b75"/>
+  <rect x="800" y="428" width="160" height="14" rx="7" fill="#5e6b75"/>
+  <text x="880" y="262" text-anchor="middle" font-size="34" font-weight="700" fill="#ffffff">Windows PC</text>
+  <text x="880" y="296" text-anchor="middle" font-size="19" fill="#d9e2ea">controlled over your network</text>
+  <!-- the hop -->
+  <path d="M420 214 C480 60 620 66 700 148" fill="none" stroke="#f2b33d" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 18"/>
+  <path transform="translate(-48 -32)" d="M748 180 L748 250 L766 233 L779 263 L796 255 L783 227 L807 226 Z" fill="#f2b33d" stroke="#0d1319" stroke-width="4" stroke-linejoin="round"/>
+  <text x="600" y="56" text-anchor="middle" font-size="24" fill="#f4f5f7">push past the edge, and you are on the other computer</text>
+  <text x="600" y="488" text-anchor="middle" font-size="20" fill="#9fb0bd">keyboard · mouse · copied text · copied files · encrypted, with no server in between</text>
+</svg>

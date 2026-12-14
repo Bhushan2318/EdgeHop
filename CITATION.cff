@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use EdgeHop or build on it, please cite it as below."
+type: software
+title: "EdgeHop: one keyboard and mouse for a Mac and a Windows PC"
+authors:
+  - family-names: "Ananth"
+    given-names: "Bhushan"
+repository-code: "https://github.com/Bhushan2318/EdgeHop"
+license: MIT
+version: 1.2.0

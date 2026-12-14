@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <title>EdgeHop</title>
+  <rect x="4" y="30" width="66" height="50" rx="9" fill="#2e7d6b"/>
+  <rect x="78" y="30" width="66" height="50" rx="9" fill="#45617a"/>
+  <path d="M30 24 C52 -2 96 -2 116 30" fill="none" stroke="#f2b33d" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M106 42 L106 92 L119 80 L128 101 L140 96 L131 76 L148 75 Z" fill="#f2b33d" stroke="#1e2a33" stroke-width="4" stroke-linejoin="round"/>
+  <text x="170" y="80" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#f4f5f7">EdgeHop</text>
+</svg>
