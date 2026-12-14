@@ -2,9 +2,9 @@
 
 ## Reporting a vulnerability
 
-Please report security problems privately, not in a public issue: on this repository open
-the **Security** tab and choose **Report a vulnerability**. Say what you found, how to
-reproduce it and what an attacker could do with it.
+Please do not put the details of a security problem in a public issue. If the repository's
+**Security** tab offers **Report a vulnerability**, use it. If it does not, open an issue
+that only asks for a private way to reach the maintainer.
 
 This is a one-person project, so allow some days for a reply.
 
